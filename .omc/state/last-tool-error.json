@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"# Move scaffold files to current directory\\n\\\\\\nmv study-companion/.gitignore . 2>/dev/null; \\\\\\nmv study-companion/app . && \\\\\\nmv study-companion/public . && \\\\\\nmv study-companion/packa...",
+  "error": "Exit code 1\nmv: rename study-companion/package-lock.json to ./package-lock.json: No such file or directory",
+  "timestamp": "2026-06-03T03:28:12.745Z",
+  "retry_count": 1
+}
